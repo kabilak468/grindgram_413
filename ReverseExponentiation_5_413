@@ -1,0 +1,9 @@
+class Solution {
+    public int reverseExponentiation(int n) {
+        int cpy=n;
+        String s=String.valueOf(n);
+        String str=new StringBuilder(s).reverse().toString();
+        int p=Integer.parseInt(str);
+        return (int)Math.pow(cpy,p);
+    }
+}
