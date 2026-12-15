@@ -1,0 +1,7 @@
+class Solution {
+    public int reverseDigits(int n) {
+        String s=String.valueOf(n);
+        String rev=new StringBuilder(s).reverse().toString();
+        return Integer.parseInt(rev);
+    }
+}
