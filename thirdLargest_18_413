@@ -1,0 +1,12 @@
+class Solution {
+    public int thirdLargest(List<Integer> arr) {
+        Collections.sort(arr,Collections.reverseOrder());
+        int r;
+        if(arr.size()<3){
+            r=-1;
+        }else{
+            r=arr.get(2);
+        }
+        return r;
+    }
+}
